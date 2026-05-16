@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">智能关窗器</string>
+
+    <!-- 首页 -->
+    <string name="home_title">自动关窗器</string>
+    <string name="notifications_title">通知中心</string>
+    <string name="no_notifications">暂无通知</string>
+    <string name="add_device">添加</string>
+
+    <!-- 房间名称 -->
+    <string name="room_all">全屋</string>
+    <string name="room_bedroom">卧室</string>
+    <string name="room_hall">门厅</string>
+    <string name="room_living">客厅</string>
+    <string name="room_kitchen">厨房</string>
+
+    <!-- 环境状态 -->
+    <string name="env_battery">平均电量</string>
+    <string name="env_temperature">温度</string>
+    <string name="env_humidity">湿度</string>
+
+    <!-- 设备状态 -->
+    <string name="device_open">已打开</string>
+    <string name="device_closed">已关闭</string>
+    <string name="device_offline">离线</string>
+    <string name="btn_open">打开</string>
+    <string name="btn_close">关闭</string>
+    <string name="battery_format">%d%%</string>
+    <string name="temperature_format">%.1f°C</string>
+    <string name="humidity_format">%d%%</string>
+
+    <!-- 设备名称 -->
+    <string name="window_master">主卧窗户</string>
+    <string name="window_second">次卧窗户</string>
+    <string name="window_living">客厅窗户</string>
+    <string name="window_hall">门厅窗户</string>
+    <string name="window_kitchen">厨房窗户</string>
+    <string name="window_study">书房窗户</string>
+    <string name="window_balcony">阳台窗户</string>
+    <string name="window_guest">客卧窗户</string>
+
+    <!-- 警报 -->
+    <string name="alert_rain">🌧️ 正在下雨！有 %d 扇窗户未关闭</string>
+    <string name="alert_temp_drop">🌡️ 气温骤降，建议关闭窗户</string>
+    <string name="alert_battery_low">⚠️ %s 电量不足（%d%%）</string>
+    <string name="alert_dismiss">忽略</string>
+    <string name="close_all_windows">一键关闭</string>
+
+    <!-- 详情页 -->
+    <string name="device_detail_title">设备详情</string>
+    <string name="control_panel">控制面板</string>
+    <string name="signal_strength">信号强度</string>
+    <string name="last_updated">最后更新</string>
+    <string name="just_now">刚刚</string>
+    <string name="minutes_ago">%d 分钟前</string>
+    <string name="hours_ago">%d 小时前</string>
+
+    <!-- 添加设备 -->
+    <string name="add_device_title">添加设备</string>
+    <string name="searching">正在搜索设备…</string>
+    <string name="no_device_found">未找到新设备</string>
+    <string name="add_manually">手动添加</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">自动关窗器</string>
+    <string name="nav_smart">智能</string>
+    <string name="nav_products">产品</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- 占位页面 -->
+    <string name="coming_soon">功能开发中…</string>
+
+    <!-- 天气 -->
+    <string name="weather_sunny">☀️ 晴天</string>
+    <string name="weather_cloudy">☁️ 多云</string>
+    <string name="weather_rainy">🌧️ 下雨</string>
+    <string name="weather_stormy">⛈️ 暴雨</string>
+</resources>
